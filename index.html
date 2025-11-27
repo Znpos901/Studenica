@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="sr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Висока школа за иконопис и сакралну уметност 'Света Земља' при манастиру Студеница.">
+    <title>Висока школа "Света Земља" | Манастир Студеница</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'studenica-blue': '#003366',
+                        'studenica-gold': '#C5A059',
+                        'studenica-red': '#7B241C',
+                        'parchment': '#F0F0EC',
+                        'parchment-dark': '#E6E6E1',
+                    },
+                    fontFamily: {
+                        'cinzel': ['"Cinzel"', 'serif'],
+                        'garamond': ['"EB Garamond"', 'serif'],
+                    },
+                    backgroundImage: {
+                        'paper-texture': "url('https://www.transparenttextures.com/patterns/cream-paper.png')",
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-parchment text-gray-900 flex flex-col min-h-screen selection:bg-studenica-gold selection:text-studenica-blue font-garamond antialiased">
+
+    <!-- Header -->
+    <header class="fixed top-0 w-full z-50 bg-parchment border-b-4 border-studenica-gold shadow-xl transition-all duration-300 bg-opacity-95 backdrop-blur-sm" id="main-header">
+        <div class="absolute inset-0 bg-paper-texture opacity-50 pointer-events-none"></div>
+        <div class="container mx-auto px-4 py-2 flex flex-col lg:flex-row justify-between items-center relative z-10">
+            <!-- Logo -->
+            <a href="#home" class="flex items-center space-x-4 mb-4 lg:mb-0 group">
+                <div class="w-14 h-14 rounded-full bg-studenica-blue flex items-center justify-center border-2 border-studenica-gold shadow-md transform group-hover:scale-105 transition-transform duration-500">
+                    <i data-lucide="cross" class="text-studenica-gold w-8 h-8"></i>
+                </div>
+                <div class="text-center lg:text-left">
+                    <h1 class="font-cinzel font-bold text-studenica-blue text-lg lg:text-xl leading-none tracking-wide">ВИСОКА ШКОЛА<br><span class="text-studenica-red">"СВЕТА ЗЕМЉА"</span></h1>
+                    <p class="font-garamond italic text-xs text-gray-600 mt-1">При манастиру Студеница • 1209/2025.</p>
+                </div>
+            </a>
+            
+            <!-- Navigation -->
+            <nav class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm font-cinzel font-bold text-studenica-blue tracking-wider">
+                <a href="#home" class="nav-link py-1 border-b-2 border-transparent hover:border-studenica-red hover:text-studenica-red transition-all duration-300">ПОЧЕТНА</a>
+                <a href="#about" class="nav-link py-1 border-b-2 border-transparent hover:border-studenica-red hover:text-studenica-red transition-all duration-300">О НАМА</a>
+                <a href="#majors" class="nav-link py-1 border-b-2 border-transparent hover:border-studenica-red hover:text-studenica-red transition-all duration-300">ПРОГРАМИ</a>
+                <a href="#admissions" class="nav-link py-1 border-b-2 border-transparent hover:border-studenica-red hover:text-studenica-red transition-all duration-300">УПИС</a>
+                <a href="#news" class="nav-link py-1 border-b-2 border-transparent hover:border-studenica-red hover:text-studenica-red transition-all duration-300">ЛЕТОПИС</a>
+                <a href="#contact" class="nav-link py-1 border-b-2 border-transparent hover:border-studenica-red hover:text-studenica-red transition-all duration-300">КОНТАКТ</a>
+            </nav>
+            
+            <!-- Language/Status -->
+            <div class="hidden lg:flex items-center space-x-3 text-xs font-cinzel font-bold text-studenica-blue border-l border-studenica-gold pl-6 ml-6">
+                <span class="text-studenica-red cursor-default">СРПСКИ</span>
+                <span class="opacity-40 cursor-not-allowed" title="У припреми">ENGLISH</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="app-container" class="flex-grow pt-[150px] lg:pt-[110px] min-h-screen relative">
+        <!-- Views Rendered Here -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-studenica-blue text-parchment border-t-4 border-studenica-gold relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 pointer-events-none pattern-bg"></div>
+        
+        <div class="container mx-auto px-6 py-12 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 text-center md:text-left">
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="font-cinzel font-bold text-studenica-gold text-lg mb-6 tracking-widest border-b border-studenica-gold/30 inline-block pb-2">КОНТАКТ</h3>
+                    <div class="space-y-3 font-garamond text-lg">
+                        <p><i data-lucide="map-pin" class="inline w-4 h-4 mr-2 text-studenica-gold"></i> Манастир Студеница, 36343, Србија</p>
+                        <p><a href="mailto:Aleksandar@holyterra.edu.rs" class="hover:text-studenica-gold transition-colors"><i data-lucide="mail" class="inline w-4 h-4 mr-2 text-studenica-gold"></i> Aleksandar@holyterra.edu.rs</a></p>
+                        <p><i data-lucide="phone" class="inline w-4 h-4 mr-2 text-studenica-gold"></i> +381 36 543 210</p>
+                    </div>
+                </div>
+
+                <!-- Quote -->
+                <div class="flex flex-col items-center justify-center">
+                    <div class="w-20 h-20 mb-6 border-2 border-studenica-gold rounded-full flex items-center justify-center bg-studenica-blue shadow-lg">
+                        <i data-lucide="church" class="w-10 h-10 text-studenica-gold"></i>
+                    </div>
+                    <blockquote class="font-garamond italic text-center text-studenica-gold/90 text-lg leading-relaxed max-w-xs">
+                        "Лепота ће спасити свет, ако свет спасе лепоту."
+                    </blockquote>
+                </div>
+
+                <!-- Links/Social -->
+                <div class="flex flex-col items-center md:items-end justify-start">
+                    <h3 class="font-cinzel font-bold text-studenica-gold text-lg mb-6 tracking-widest border-b border-studenica-gold/30 inline-block pb-2">МРЕЖЕ</h3>
+                    <div class="flex space-x-6 mb-8">
+                        <a href="#" class="hover:text-studenica-gold transition-transform hover:-translate-y-1 duration-300"><i data-lucide="instagram" class="w-6 h-6"></i></a>
+                        <a href="#" class="hover:text-studenica-gold transition-transform hover:-translate-y-1 duration-300"><i data-lucide="facebook" class="w-6 h-6"></i></a>
+                        <a href="#" class="hover:text-studenica-gold transition-transform hover:-translate-y-1 duration-300"><i data-lucide="youtube" class="w-6 h-6"></i></a>
+                    </div>
+                    <p class="font-garamond text-sm opacity-60 text-right">
+                        Благослов Његовог Преосвештенства<br>Епископа жичког
+                    </p>
+                </div>
+            </div>
+            
+            <div class="border-t border-studenica-gold/30 mt-12 pt-8 text-center font-garamond text-sm opacity-60">
+                &copy; 2025 Висока школа за иконопис и сакралну уметност "Света Земља". Сва права задржана.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="main.js"></script>
+</body>
+</html>
